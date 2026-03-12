@@ -1,0 +1,14 @@
+# Data and local files
+Dataset/
+*.nii
+*.nii.gz
+*.dcm
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environments and Editor
+med_env/
+.env
+.vscode/
